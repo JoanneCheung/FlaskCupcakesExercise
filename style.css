@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; padding: 20px; }
+.container { max-width: 700px; margin: 0 auto; }
+#cupcakes-list li { list-style: none; margin-bottom: 10px; }
+#cupcakes-list img { vertical-align: middle; margin-right: 10px; }

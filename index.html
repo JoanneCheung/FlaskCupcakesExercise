@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cupcakes</title>
+<link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+<div class="container">
+<h1>Cupcakes</h1>
+
+
+<ul id="cupcakes-list"></ul>
+
+
+<h2>Add a new cupcake</h2>
+<form id="new-cupcake-form">
+<input name="flavor" placeholder="Flavor" required />
+<input name="size" placeholder="Size" required />
+<input name="rating" placeholder="Rating" required />
+<input name="image" placeholder="Image URL (optional)" />
+<button>Add cupcake</button>
+</form>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
